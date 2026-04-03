@@ -5,6 +5,8 @@ Bem vindo(a) a wiki do WallauLab 😄
 Links para alguns guias e tutoriais atrelados à projetos de bioinformática.
 
 - [Introduction to Git | Google IT Automation with Python Certificate](https://www.youtube.com/watch?v=0szcEwY-INI&list=PLTZYG7bZ1u6qck0rYNHO2Yfjzq5ZRRTCe): Play list com o curso que cobre toda a base de git e github, ofertado pela Google.
+- [Princípios FAIR](https://www.go-fair.org/fair-principles/): Diretrizes para compartilhamento de informações de forma estruturada.
+- [Benchling](https://www.benchling.com/learning-labs): Plataforma para caderno digital de laboratório.
 - [Versionamento Semântico](https://semver.org/lang/pt-BR/): Especificações do sistema de versionamento que usamos em diferentes projetos do grupo de pesquisa.
 - [Read The Docs](https://docs.readthedocs.com/platform/stable/): Documentação do sistema de documentação Read The Docs. Ideal para projetos que precisam de documentação versionada, e opcionalmente, em mais de um idioma.
 
