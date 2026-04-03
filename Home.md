@@ -14,7 +14,7 @@ Links para alguns guias e tutoriais atrelados à projetos de bioinformática.
 
 - [Deep Virome Explorer](https://github.com/WallauBioinfo/deep_virome_explorer): Aka DVE, workflow em nextflow para análise metagenômica de vírus.
 - [EEfinder](https://github.com/WallauBioinfo/EEfinder): Ferramenta python para identificação de elementos endógenos.
-- [FlusionFinder](https://github.com/WallauBioinfo/FlusionFinder): Workflow em nextflow para análise genômica de influenza
+- [FlusionFinder](https://github.com/WallauBioinfo/FlusionFinder): Workflow em nextflow para análise genômica de influenza.
 - [epireport](https://github.com/WallauBioinfo/epireport): Coletânea de scripts para apoiar a construção de relatórios epidemiológicos da Rede Genômica Fiocruz.
 - [Módulos](https://github.com/WallauBioinfo/Modules): Módulos de nextflow para serem usados em diferentes projetos.
 - [Veritas](https://github.com/WallauBioinfo/veritas): Ferramenta em python para validação de variantes virais (haplóide). Datasets atrelados a ferramenta são depositados no [Veritas_data](https://github.com/WallauBioinfo/veritas_data).
